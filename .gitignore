@@ -1,0 +1,19 @@
+# this file is a template from internet and i modified it to fit my needs
+
+node_modules/
+.expo/
+dist/
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+
+# macOS
+.DS_Store
+
+# temporary files created by Metro to check the health of the file watcher
+.metro-health-check*

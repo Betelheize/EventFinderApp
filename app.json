@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "EventFinderApp",
+    "slug": "event-finder-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#6366f1"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.eventfinder.app"
+    },
+    "android": {
+      "package": "com.eventfinder.app",
+      "backgroundColor": "#6366f1"
+    }
+  }
+}
