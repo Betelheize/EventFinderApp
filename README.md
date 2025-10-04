@@ -1,15 +1,14 @@
        _____________________
       |                     |
       |                     |
-      |   GitHub Explorer   |
+      |   Event Finder      |
       |                     |
       |    ╱|、            |
       |   (˚ˎ 。7          |
       |    |、˜〵          |
       |    じしˍ,)ノ       |
       |                     |
-      |  search & discover  |
-      |       repos!        |
+      |  search  events     |
       |_____________________|
 
          < Happy Coding! />
